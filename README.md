@@ -18,7 +18,7 @@ I'm a Computer Science student at BRAC University in Bangladesh, passionate abou
 ## 📫 Let's Connect
 - **Email**: sohanul0711@gmail.com
 - **LinkedIn**: [Sayed Sohanul Islam](https://linkedin.com/in/sayed-sohanul-islam-934159240/)
-- **Codeforces**: [sayedsohanulislam](https://codeforces.com/profile/sayedsohanulislam)
+- **Codeforces**: [sayedsohanulislam](https://codeforces.com/profile/sayedsohanulislamm)
 - **Discord**: sayedsohanul
 
 I'm looking for internships, remote job opportunities, or freelance projects. If you're interested in collaborating or have opportunities, reach out—let's build something great!
