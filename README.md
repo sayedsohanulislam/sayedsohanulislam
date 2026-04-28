@@ -1,37 +1,47 @@
-<h1 align="center">Hello there👋, I'm Sayed Sohanul Islam</h1>
-<h3 align="center">An undergrad CS student and a passionate learner from BRAC University, Bangladesh</h3>
+﻿[![Email](https://img.shields.io/badge/-sohanul0711@gmail.com-c14438?style=flat-square&logo=gmail&logoColor=white)](mailto:sohanul0711@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Profile-blue?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/sayed-sohanul-islam-934159240/)
+[![Codeforces](https://img.shields.io/badge/Codeforces-Profile-333?style=flat-square&logo=codeforces&logoColor=white)](https://codeforces.com/profile/sayedsohanulislam)
 
-- 🔭 I’m currently working on **a project named "Conference Management System".**
-
-- 📫 How to reach me **sohanul0711@gmail.com **
-
-<h3 align="left">Connect with me:</h3>
 <p align="left">
-<a href="https://linkedin.com/in/sayed-sohanul-islam-934159240/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="sayed-sohanul-islam-934159240/" height="30" width="40" /></a>
-<a href="https://codeforces.com/profile/sayedsohanulislam" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/codeforces.svg" alt="sayedsohanulislam" height="30" width="40" /></a>
-<a href="https://discord.gg/sayedsohanul" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/discord.svg" alt="sayedsohanul" height="30" width="40" /></a>
+  <img src="https://github-readme-stats.vercel.app/api?username=sayedsohanulislam&show_icons=true&theme=tokyonight" alt="Sayed's GitHub stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sayedsohanulislam&layout=compact&theme=tokyonight" alt="Top languages" />
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.php.net" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> </p>
+# Hello there 👋 I'm Sayed Sohanul Islam
+Undergrad CS student building web apps and OpenGL games. I focus on shipping practical projects and learning by doing. Open to internships and junior remote roles.
 
-<p align = "center"><img align="center" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=sayedsohanulislam&theme=monokai" alt="sayedsohanulislam" /></p>
-<p align = "center"><img align="center" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=sayedsohanulislam&theme=monokai" alt="sayedsohanulislam" /><img align="center" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=sayedsohanulislam&theme=monokai" alt="sayedsohanulislam" /></p>
-<p align = "center"><img align="center" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=sayedsohanulislam&theme=monokai" alt="sayedsohanulislam" /><img align="center" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=sayedsohanulislam&theme=monokai" alt="sayedsohanulislam" /></p>
+## TL;DR
+- I build web apps, backend services, and interactive OpenGL demos.
+- Currently: Conference Management System (admin dashboard + submission flow).
+- Looking for: internships, entry-level roles, and freelance projects.
 
-<!--
-**sayedsohanulislam/sayedsohanulislam** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Skills & Tools
+- Languages: Python · C · PHP · JavaScript
+- Web & Backend: (add frameworks you use: e.g., Flask, Express, PHP)
+- Graphics: OpenGL, basic 3D rendering, game prototypes
+- Dev: Git, SQL (MySQL/Postgres), Linux, basic Docker, unit testing
 
-Template from: https://rahuldkjain.github.io/gh-profile-readme-generator/
+## Selected projects
+- **Conference Management System** — Web app for submissions, schedules, and attendee management. [Repo →](https://github.com/sayedsohanulislam/Conference-Management-System)  
+  Tech: PHP · MySQL — features: user auth, submission forms, CSV export.
+- **The Predator Maze (3D)** — OpenGL-based maze game demo. [Repo →](https://github.com/sayedsohanulislam/The-Predator-Maze-3D-)  
+  Tech: C · OpenGL — interactive 3D movement and simple AI.
+- **House with Rainfall (OpenGL)** — Graphics demo showing textured rendering and effects. [Repo →](https://github.com/sayedsohanulislam/House-with-Rainfall-Computer-Graphics-using-OpenGl-)
 
-Here are some ideas to get you started:
+*(Pin the 3–6 repos above on your profile and add a short demo GIF for each.)*
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Currently working on
+- Conference Management System — building the admin dashboard and submission workflow. Demo GIF coming soon.
+
+## How to reach me
+- Email: sohanul0711@gmail.com  
+- LinkedIn: https://linkedin.com/in/sayed-sohanul-islam-934159240/  
+- Codeforces: https://codeforces.com/profile/sayedsohanulislam
+
+## Quick wins (what I'll do next if you want)
+- Add demo GIFs/screenshots for top projects (upload to `assets/`).
+- Improve project READMEs with setup & run steps.
+- Pin best repos and add one-line summaries.
+
+---
+If you want, I can open a PR with these changes (I’ll create branch `profile/readme-update`). Otherwise paste this into the editor and commit.
