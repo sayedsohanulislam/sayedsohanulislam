@@ -1,37 +1,38 @@
-<h1 align="center">Hello there👋, I'm Sayed Sohanul Islam</h1>
-<h3 align="center">An undergrad CS student and a passionate learner from BRAC University, Bangladesh</h3>
+# Hi, I'm Sayed Sohanul Islam 👋
 
-- 🔭 I’m currently working on **a project named "Conference Management System".**
+I'm a Computer Science student at BRAC University in Bangladesh, passionate about coding and building real-world solutions. I love turning ideas into functional software, whether it's web apps, games, or backend systems. As an undergrad, I'm always learning and pushing my limits to create impactful projects.
 
-- 📫 How to reach me **sohanul0711@gmail.com **
+## 🚀 Current Project
+**Conference Management System** - A web-based platform for organizing and managing conferences. Built with PHP for the backend, Python for scripting, and modern web tech. Currently in active development—excited to see it come to life!
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/sayed-sohanul-islam-934159240/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="sayed-sohanul-islam-934159240/" height="30" width="40" /></a>
-<a href="https://codeforces.com/profile/sayedsohanulislam" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/codeforces.svg" alt="sayedsohanulislam" height="30" width="40" /></a>
-<a href="https://discord.gg/sayedsohanul" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/discord.svg" alt="sayedsohanul" height="30" width="40" /></a>
+## 💻 Skills & Tech Stack
+- **Languages**: Python, C, PHP
+- **Areas of Interest**: Web Development, Game Development (OpenGL), Competitive Programming
+- **Tools**: Git, VS Code, and learning more every day
+
+## 🏆 Featured Projects
+- **[Conference-Management-System](https://github.com/sayedsohanulislam/Conference-Management-System)** - Full-stack conference management app.
+- **[The-Predator-Maze-3D-](https://github.com/sayedsohanulislam/The-Predator-Maze-3D-)** - 3D maze game using OpenGL.
+- **[House-with-Rainfall-Computer-Graphics-using-OpenGl-](https://github.com/sayedsohanulislam/House-with-Rainfall-Computer-Graphics-using-OpenGl-)** - Computer graphics project with rainfall effects.
+
+## 📫 Let's Connect
+- **Email**: sohanul0711@gmail.com
+- **LinkedIn**: [Sayed Sohanul Islam](https://linkedin.com/in/sayed-sohanul-islam-934159240/)
+- **Codeforces**: [sayedsohanulislam](https://codeforces.com/profile/sayedsohanulislam)
+- **Discord**: sayedsohanul
+
+I'm looking for internships, remote job opportunities, or freelance projects. If you're interested in collaborating or have opportunities, reach out—let's build something great!
+
+---
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=sayedsohanulislam&theme=monokai" alt="Profile Details" />
 </p>
-
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.php.net" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> </p>
-
-<p align = "center"><img align="center" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=sayedsohanulislam&theme=monokai" alt="sayedsohanulislam" /></p>
-<p align = "center"><img align="center" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=sayedsohanulislam&theme=monokai" alt="sayedsohanulislam" /><img align="center" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=sayedsohanulislam&theme=monokai" alt="sayedsohanulislam" /></p>
-<p align = "center"><img align="center" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=sayedsohanulislam&theme=monokai" alt="sayedsohanulislam" /><img align="center" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=sayedsohanulislam&theme=monokai" alt="sayedsohanulislam" /></p>
-
-<!--
-**sayedsohanulislam/sayedsohanulislam** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Template from: https://rahuldkjain.github.io/gh-profile-readme-generator/
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=sayedsohanulislam&theme=monokai" alt="Repos per Language" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=sayedsohanulislam&theme=monokai" alt="Most Commit Language" />
+</p>
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=sayedsohanulislam&theme=monokai" alt="Stats" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=sayedsohanulislam&theme=monokai" alt="Productive Time" />
+</p>
